@@ -1,2 +1,3 @@
 Site scheme:
-![Site scheme](https://ibb.co/3B6GfcP)
+
+![Site scheme](https://i.ibb.co/LnjbQ1s/2021-11-13-104412.png)
